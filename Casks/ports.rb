@@ -1,6 +1,6 @@
 cask "ports" do
-  version "1.1.1"
-  sha256 "6b61a60d51aec81d7de3744d7a685c142ebda47024f71f485ca52181d4d541f3"
+  version "1.1.2"
+  sha256 "bedea9b081603867f237cce30e64421653bae4f1d661cddc295ab59f45c05f5c"
 
   url "https://ports.graffio.co/Ports-#{version}.zip"
   name "Ports"
